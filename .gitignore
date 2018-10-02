@@ -5,3 +5,5 @@ data/processed
 
 logs
 predictions
+config.bat
+node_modules
