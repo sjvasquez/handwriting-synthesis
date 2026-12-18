@@ -179,11 +179,11 @@ def draw(
     for x, y, eos in strokes:
         stroke.append((x, y))
         if eos == 1:
-            coords = zip(*stroke)
+            coords = list(zip(*stroke))
             ax.plot(coords[0], coords[1], 'k')
             stroke = []
     if stroke:
-        coords = zip(*stroke)
+        coords = list(zip(*stroke))
         ax.plot(coords[0], coords[1], 'k')
         stroke = []
 
@@ -193,14 +193,14 @@ def draw(
     ax.set_aspect('equal')
     plt.tick_params(
         axis='both',
-        left='off',
-        top='off',
-        right='off',
-        bottom='off',
-        labelleft='off',
-        labeltop='off',
-        labelright='off',
-        labelbottom='off'
+        left=False,
+        top=False,
+        right=False,
+        bottom=False,
+        labelleft=False,
+        labeltop=False,
+        labelright=False,
+        labelbottom=False
     )
 
     if ascii_seq is not None:
